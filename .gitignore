@@ -1,0 +1,7 @@
+*.zip
+*.rar
+.DS_Store
+Thumbs.db
+.env
+*.log
+node_modules/

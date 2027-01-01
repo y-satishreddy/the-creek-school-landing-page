@@ -1,0 +1,1687 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Creek Planet School | Admissions Open 2027–28</title>
+
+    <!-- Tailwind CSS & Global Brand Theme Tokens -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                blue: "#1a4693",
+                turquoise: "#63ddde",
+                sky: "#71d0ff",
+                ink: "#181818",
+              },
+              surface: {
+                page: "#ffffff",
+                soft: "#f7fbfc",
+                footer: "#181818",
+              },
+              heading: "#2d3748",
+              body: "#4d4d4d",
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Google Fonts: Raleway & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animations & Custom Global Stylesheet -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="shortcut icon"
+      href="assets/img/favicon.png"
+      type="image/x-icon"
+    />
+  </head>
+
+  <body class="bg-surface-page text-body">
+    <!-- ===================================================================
+         Sticky Header & Navigation
+         =================================================================== -->
+    <header
+      id="siteHeader"
+      class="sticky top-0 z-40 w-full bg-white transition-shadow duration-300"
+    >
+      <div
+        class="header-inner site-container flex items-center justify-between gap-4"
+      >
+        <!-- Brand Logo -->
+        <a
+          href="#"
+          class="header-logo flex shrink-0 items-center"
+          aria-label="The Creek Planet School home"
+        >
+          <img
+            src="assets/img/logo.svg"
+            alt="The Creek Planet School"
+            class="h-12 w-auto object-contain"
+          />
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav
+          class="hidden items-center gap-5 lg:flex xl:gap-8"
+          aria-label="Primary navigation"
+        >
+          <a class="nav-link" href="#about">About The Creek</a>
+          <a class="nav-link" href="#learning">Learning Approach</a>
+          <a class="nav-link" href="#campus">Campus</a>
+          <a class="nav-link" href="#academics">Academics</a>
+          <a class="nav-link" href="#admissions">Admissions</a>
+        </nav>
+
+        <!-- Desktop CTA Button -->
+        <a
+          href="#enquiry"
+          class="header-cta hidden self-stretch lg:inline-flex"
+        >
+          Request a Call Back
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="menuToggle"
+          class="menu-toggle lg:hidden"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNav" class="mobile-nav lg:hidden" aria-hidden="true">
+      <button
+        class="mobile-nav-backdrop"
+        type="button"
+        data-menu-close
+        aria-label="Close navigation"
+      ></button>
+      <aside
+        class="mobile-nav-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Mobile navigation"
+      >
+        <div
+          class="flex items-center justify-between border-b border-slate-200 pb-6"
+        >
+          <a
+            href="#"
+            class="header-logo flex shrink-0 items-center"
+            aria-label="The Creek Planet School home"
+          >
+            <img
+              src="assets/img/logo.svg"
+              alt="The Creek Planet School"
+              class="h-auto w-full object-contain py-1"
+            />
+          </a>
+          <button
+            class="menu-close"
+            type="button"
+            data-menu-close
+            aria-label="Close navigation"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <p
+          class="mt-8 mb-3 type-label uppercase tracking-widest text-brand-turquoise"
+        >
+          Discover The Creek
+        </p>
+
+        <nav class="mobile-nav-links flex flex-col">
+          <a href="#about">
+            <span class="type-body-sm text-slate-400">01</span>
+            <span>About The Creek</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#learning">
+            <span class="type-body-sm text-slate-400">02</span>
+            <span>Learning Approach</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#campus">
+            <span class="type-body-sm text-slate-400">03</span>
+            <span>Campus</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#academics">
+            <span class="type-body-sm text-slate-400">04</span>
+            <span>Academics</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#admissions">
+            <span class="type-body-sm text-slate-400">05</span>
+            <span>Admissions</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+
+        <div class="mt-auto pt-8">
+          <a href="#enquiry" class="mobile-nav-cta">
+            <span>Request a Call Back</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <p class="mt-4 type-body-sm text-slate-500">
+            Where young minds grow with nature.
+          </p>
+          <p class="mobile-nav-decor" aria-hidden="true">
+            GROW · EXPLORE · DISCOVER
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <main>
+      <!-- =================================================================
+           Section 1: Hero Banner & Callback Enquiry Form
+           ================================================================= -->
+      <section
+        class="hero-section relative isolate overflow-hidden sm:bg-brand-ink"
+      >
+        <!-- Hero Background & Contrast Scrim -->
+        <div
+          class="hero-bg absolute inset-x-0 top-0 -z-10 sm:inset-0"
+          role="img"
+          aria-label="Child exploring a globe in a bright Creek classroom"
+        ></div>
+        <div class="hero-shade absolute inset-x-0 top-0 -z-10 sm:inset-0"></div>
+
+        <!-- Hero Content Container -->
+        <div
+          class="hero-stage site-container grid grid-cols-1 items-center gap-0 pb-6 sm:gap-10 sm:py-12 lg:grid-cols-12 lg:gap-12 lg:py-16"
+        >
+          <!-- Hero Headline & Proof Stats -->
+          <div
+            class="hero-copy text-white lg:col-span-7 lg:self-end lg:pb-20"
+            data-aos="fade-up"
+          >
+            <h1 class="type-display max-w-xl text-white">
+              Where curiosity grows
+              <strong class="block font-semibold"> into confidence.</strong>
+            </h1>
+            <p class="text-white max-w-md mt-4">
+              At The Creek, children will learn to explore and express
+              themselves through meaningful learning experiences rooted in
+              nature.
+            </p>
+            <!-- Hero Proof Points -->
+            <div
+              class="mt-6 grid grid-cols-2 gap-x-6 gap-y-4 sm:mt-8 sm:flex sm:flex-wrap sm:items-center sm:gap-x-8"
+            >
+              <div class="border-r border-brand-turquoise md:border-none">
+                <span class="block type-stat-value text-white">Since 2008</span>
+                <span class="type-stat-label text-white/80"
+                  >CBSE schooling in Hyderabad</span
+                >
+              </div>
+              <span
+                class="hidden h-9 w-px bg-brand-turquoise sm:block"
+                aria-hidden="true"
+              ></span>
+              <div>
+                <span class="block type-stat-value text-white">6 campuses</span>
+                <span class="type-stat-label text-white/80"
+                  >Across Hyderabad</span
+                >
+              </div>
+              <span
+                class="hidden h-9 w-px bg-brand-turquoise sm:block"
+                aria-hidden="true"
+              ></span>
+              <div class="col-span-2 sm:col-span-1">
+                <span class="block type-stat-value text-white"
+                  >5,000+ students</span
+                >
+                <span class="type-stat-label text-white/80"
+                  >Nursery to Grade 12</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Callback Enquiry Card -->
+          <div
+            id="enquiry"
+            class="w-full pt-5 sm:pt-0 lg:col-span-5 lg:justify-self-end"
+          >
+            <form
+              id="callbackForm"
+              class="form-card mx-auto w-full max-w-md"
+              novalidate
+              data-aos="fade-left"
+              data-aos-delay="100"
+            >
+              <!-- Admissions Open Badge -->
+              <div
+                class="mb-4 inline-flex items-center gap-2 rounded-full bg-brand-turquoise px-3 py-1.5 type-label font-semibold text-brand-blue"
+              >
+                <span class="h-2 w-2 rounded-full bg-brand-blue"></span>
+                Admissions open for 2027–28
+              </div>
+
+              <!-- Card Header -->
+              <div class="mb-1 flex items-center justify-between gap-3">
+                <h2 class="type-form-title text-brand-blue">Talk to us now</h2>
+                <img
+                  src="assets/img/enquiry.svg"
+                  alt=""
+                  aria-hidden="true"
+                  class="h-6 w-6 shrink-0 object-contain"
+                />
+              </div>
+              <p class="mb-5 type-form-intro text-body">
+                Tell us a little about your child. Our admissions team will call
+                to answer your questions and help you plan a campus visit.
+              </p>
+
+              <!-- Field 1: Parent's name -->
+              <div class="form-field">
+                <label for="parentName">Parent's name <span>*</span></label>
+                <input
+                  id="parentName"
+                  name="parentName"
+                  type="text"
+                  placeholder="Your name"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  maxlength="60"
+                />
+                <small class="field-error" id="parentNameError"></small>
+              </div>
+
+              <!-- Field 2: Contact number -->
+              <div class="form-field">
+                <label for="phone">Contact number <span>*</span></label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="numeric"
+                  placeholder="+91 Mobile number"
+                  autocomplete="tel"
+                  required
+                />
+                <small class="field-error" id="phoneError"></small>
+              </div>
+
+              <!-- Fields 3 & 4: Grade & Campus -->
+              <div class="grid grid-cols-2 gap-3 sm:gap-4">
+                <div class="form-field">
+                  <label for="grade">Grade <span>*</span></label>
+                  <select id="grade" name="grade" required>
+                    <option value="">Select</option>
+                    <option>Play Group</option>
+                    <option>Nursery</option>
+                    <option>PP 1</option>
+                    <option>PP 2</option>
+                    <option>Grade 1</option>
+                    <option>Grade 2</option>
+                    <option>Grade 3</option>
+                    <option>Grade 4</option>
+                    <option>Grade 5</option>
+                    <option>Grade 6</option>
+                    <option>Grade 7</option>
+                    <option>Grade 8</option>
+                    <option>Grade 9</option>
+                    <option>Grade 10</option>
+                  </select>
+                  <small class="field-error" id="gradeError"></small>
+                </div>
+
+                <div class="form-field">
+                  <label for="campus">Campus <span>*</span></label>
+                  <select id="campus" name="campus" required>
+                    <option value="">Select</option>
+                    <option value="Mercury-Bowrampet">
+                      Mercury, Bowrampet
+                    </option>
+                    <option value="Venus-Bachupally">Venus, Bachupally</option>
+                    <option value="Neptune-Kukatpally">
+                      Neptune, Kukatpally
+                    </option>
+                    <option value="Orbit-Medchal">Orbit, Medchal</option>
+                    <option value="Sr-Seeds-Chandanagar">
+                      Sr. Seeds, Chandanagar
+                    </option>
+                    <option value="Sr-Seeds-Primary-Vediri-Township">
+                      Sr. Seeds Primary, Vediri Township
+                    </option>
+                  </select>
+                  <small class="field-error" id="campusError"></small>
+                </div>
+              </div>
+
+              <!-- Field 5: Email address -->
+              <div class="form-field mt-1">
+                <label for="email">Email address <span>*</span></label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="Your email address"
+                  autocomplete="email"
+                  required
+                />
+                <small class="field-error" id="emailError"></small>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="submit-btn mt-3 w-full">
+                Request a Call Back
+              </button>
+
+              <!-- Form Footnote -->
+              <p class="mt-3 text-center type-form-note text-slate-600">
+                By submitting this form, We'll only call about admissions.
+              </p>
+
+              <p
+                id="formStatus"
+                class="mt-2 hidden text-center text-xs font-medium"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 2: Three Highlights & Statement Banner
+           ================================================================= -->
+      <section class="bg-surface-page">
+        <div
+          class="site-container grid grid-cols-1 divide-y-2 divide-slate-200 py-5 sm:grid-cols-3 sm:divide-x-2 sm:divide-y-0 lg:py-7"
+        >
+          <!-- Benefit 1 -->
+          <div
+            class="benefit flex items-center gap-4 px-1 py-4 sm:px-5 sm:py-3"
+          >
+            <span
+              class="flex h-12 w-12 shrink-0 items-center justify-center"
+              data-aos="fade-down"
+              data-aos-duration="700"
+              data-aos-once="true"
+            >
+              <img
+                src="assets/img/enquiry.svg"
+                alt="Share a few details"
+                title="Share a few details"
+                aria-hidden="true"
+                class="h-12 w-12 object-contain"
+              />
+            </span>
+            <div
+              data-aos="fade-up"
+              data-aos-duration="700"
+              data-aos-once="true"
+            >
+              <h2 class="type-h4">Share a few details</h2>
+              <p class="mt-1 leading-relaxed">
+                Four quick fields. Under a minute.
+              </p>
+            </div>
+          </div>
+
+          <!-- Benefit 2 -->
+          <div
+            class="benefit flex items-center gap-4 px-1 py-4 sm:px-5 sm:py-3"
+          >
+            <span
+              class="flex h-12 w-12 shrink-0 items-center justify-center"
+              data-aos="fade-down"
+              data-aos-duration="700"
+              data-aos-once="true"
+            >
+              <img
+                src="assets/img/callback.svg"
+                alt="We call you back"
+                title="We call you back"
+                aria-hidden="true"
+                class="h-12 w-12 object-contain"
+              />
+            </span>
+            <div
+              data-aos="fade-up"
+              data-aos-duration="700"
+              data-aos-once="true"
+            >
+              <h2 class="type-h4">We call you back</h2>
+              <p class="mt-1 leading-relaxed">
+                Fees, seats and grades, explained.
+              </p>
+            </div>
+          </div>
+
+          <!-- Benefit 3 -->
+          <div
+            class="benefit flex items-center gap-4 px-1 py-4 sm:px-5 sm:py-3"
+          >
+            <span
+              class="flex h-12 w-12 shrink-0 items-center justify-center"
+              data-aos="fade-down"
+              data-aos-duration="700"
+              data-aos-once="true"
+            >
+              <img
+                src="assets/img/visit.svg"
+                alt="Visit the campus"
+                title=""
+                aria-hidden="true"
+                class="h-12 w-12 object-contain"
+              />
+            </span>
+            <div
+              data-aos="fade-up"
+              data-aos-duration="700"
+              data-aos-once="true"
+            >
+              <h2 class="type-h4">Visit the campus</h2>
+              <p class="mt-1 leading-relaxed">
+                Walk the grounds with your child.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statement Banner (#about) -->
+      <section id="about" class="site-section bg-brand-blue text-white">
+        <div class="site-container text-center">
+          <p
+            class="type-statement mx-auto max-w-7xl text-white"
+            data-aos="zoom-in"
+            data-aos-duration="700"
+            data-aos-once="true"
+          >
+            Since 2008, The Creek has helped children
+            <strong class="font-semibold"
+              >learn with curiosity, grow with confidence</strong
+            >
+            and stay close to nature, from
+            <strong class="font-semibold">Nursery to Grade 12</strong>
+          </p>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 3: The Creek Learning Pillars (#learning)
+           ================================================================= -->
+      <section
+        id="learning"
+        class="site-section relative overflow-hidden bg-surface-soft"
+      >
+        <!-- Desktop / Tablet Horizontal Wave -->
+        <img
+          src="assets/img/wave.png"
+          alt=""
+          aria-hidden="true"
+          class="wave-pillars pointer-events-none absolute left-0 z-0 hidden h-16 w-full object-contain md:block"
+        />
+
+        <div class="site-container relative z-10">
+          <div
+            class="grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-8 lg:gap-12"
+          >
+            <!-- Feature 1 -->
+            <div class="feature-card" data-aos="fade-up">
+              <div class="relative z-10 w-fit bg-surface-soft">
+                <img
+                  src="assets/img/learning.svg"
+                  alt="Modern learning"
+                  class="h-auto w-36 object-contain"
+                />
+              </div>
+              <h3 class="type-h3 py-2">Learning that sticks.</h3>
+              <p class="type-body">
+                Concepts are explained clearly and practised often, with lessons
+                that step outside the classroom, so understanding lasts well
+                beyond the exam.
+              </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="120">
+              <div class="relative z-10 w-fit bg-surface-soft">
+                <img
+                  src="assets/img/holistic.svg"
+                  alt="Holistic growth"
+                  class="h-auto w-36 object-contain"
+                />
+              </div>
+              <h3 class="type-h3 py-2">Every side of your child.</h3>
+              <p class="type-body">
+                Academics, culture, sport and emotional support grow together,
+                so no part of growing up is left to chance.
+              </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="240">
+              <div class="relative z-10 w-fit bg-surface-soft">
+                <img
+                  src="assets/img/nurturing.svg"
+                  alt="Nurturing environment"
+                  class="h-auto w-36 object-contain"
+                />
+              </div>
+              <h3 class="type-h3 py-2">A place to feel safe.</h3>
+              <p class="type-body">
+                Calm campuses, safe transport and caring teachers give every
+                child the security to try, learn and grow.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 4: Nature-Led Campus (#campus)
+           ================================================================= -->
+      <section
+        id="campus"
+        class="site-section relative overflow-hidden bg-surface-page"
+      >
+        <div class="site-container">
+          <!-- Section Heading -->
+          <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
+            <h2 class="type-h2">
+              Where nature becomes
+              <strong class="font-semibold">part of learning.</strong>
+            </h2>
+            <p class="type-body-lg mt-4">
+              Our campuses are built with eco-friendly materials, without
+              disturbing the land around them. Trees, open grounds and fresh air
+              are part of every school day.
+            </p>
+          </div>
+
+          <!-- Staggered Nature Gallery with Wave Motif -->
+          <div class="relative mt-12 sm:mt-16">
+            <!-- <img
+              src="assets/img/wave.png"
+              alt=""
+              aria-hidden="true"
+              class="pointer-events-none absolute inset-x-0 top-40 hidden h-20 w-full object-contain md:block"
+            /> -->
+
+            <div
+              class="relative z-10 grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8 lg:gap-12"
+            >
+              <!-- Card 1 -->
+              <article data-aos="fade-up">
+                <div class="overflow-hidden">
+                  <img
+                    src="assets/img/campus.jpg"
+                    alt="Campus buildings surrounded by landscaped trees"
+                    class="aspect-[4/5] w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+                <h3 class="type-h3 mt-5">Built around the land.</h3>
+                <p class="type-body mt-2">
+                  Shaped by the natural lie of the land, not levelled flat.
+                </p>
+              </article>
+
+              <!-- Card 2 -->
+              <article class="md:mt-16" data-aos="fade-up" data-aos-delay="120">
+                <div class="overflow-hidden">
+                  <img
+                    src="assets/img/trees.jpg"
+                    alt="Outdoor lessons under campus trees"
+                    class="aspect-[4/5] w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+                <h3 class="type-h3 mt-5">Lessons under the trees.</h3>
+                <p class="type-body mt-2">
+                  Some lessons step outdoors, where children learn by observing
+                  the world around them.
+                </p>
+              </article>
+
+              <!-- Card 3 -->
+              <article class="md:mt-6" data-aos="fade-up" data-aos-delay="240">
+                <div class="overflow-hidden">
+                  <img
+                    src="assets/img/nature.jpg"
+                    alt="Children learning outdoors with a teacher"
+                    class="aspect-[4/5] w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+                <h3 class="type-h3 mt-5">Gentle on nature.</h3>
+                <p class="type-body mt-2">
+                  Children grow up caring for the place they learn in.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Section CTA -->
+          <!-- <div
+            class="mt-12 flex justify-center"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <a href="assets/pdf/brochure.pdf" download class="btn-outline">
+              Download Brochure
+            </a>
+          </div> -->
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 5: Learning Beyond Classrooms
+           ================================================================= -->
+      <section class="site-section relative overflow-hidden bg-surface-soft">
+        <div class="site-container">
+          <!-- Two-Column Header -->
+          <div
+            class="mb-10 grid grid-cols-1 gap-5 md:mb-12 md:grid-cols-2 md:items-start md:gap-10"
+          >
+            <div data-aos="fade-right">
+              <h2 class="type-h2">
+                Learning doesn't stop
+                <strong class="block font-semibold"
+                  >at the classroom door.</strong
+                >
+              </h2>
+            </div>
+            <div class="md:pt-2" data-aos="fade-left" data-aos-delay="100">
+              <p class="type-body-lg">
+                Celebrations, clubs and competitions are part of every school
+                year. What happens beyond lessons builds the confidence and
+                character children carry for life.
+              </p>
+            </div>
+          </div>
+
+          <!-- 4-Column Activity Grid -->
+          <div
+            class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6"
+          >
+            <!-- Card 1: Sport & movement -->
+            <article class="group" data-aos="fade-up">
+              <div class="overflow-hidden">
+                <img
+                  src="assets/img/sports.jpg"
+                  alt="Students enjoying sports and athletics on campus"
+                  class="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4 border-t border-slate-300 pt-4">
+                <img
+                  src="assets/img/sport.svg"
+                  alt=""
+                  aria-hidden="true"
+                  class="h-14 w-14 object-contain"
+                />
+                <h3 class="type-h4 mt-3 text-body">Sport &amp; Movement</h3>
+                <p class="type-body mt-1.5">
+                  Modern sports facilities for teamwork, fitness and healthy
+                  habits.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2: Arts & expression -->
+            <article class="group" data-aos="fade-up" data-aos-delay="100">
+              <div class="overflow-hidden">
+                <img
+                  src="assets/img/arts.png"
+                  alt="Students participating in art and creative expression"
+                  class="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4 border-t border-slate-300 pt-4">
+                <img
+                  src="assets/img/arts.svg"
+                  alt=""
+                  aria-hidden="true"
+                  class="h-14 w-14 object-contain"
+                />
+                <h3 class="type-h4 mt-3 text-body">Arts &amp; Expression</h3>
+                <p class="type-body mt-1.5">
+                  Cultural events and celebrations that give every child a
+                  voice.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3: Hands-on learning -->
+            <article class="group" data-aos="fade-up" data-aos-delay="200">
+              <div class="overflow-hidden">
+                <img
+                  src="assets/img/project.jpg"
+                  alt="Students working on hands-on classroom projects"
+                  class="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4 border-t border-slate-300 pt-4">
+                <img
+                  src="assets/img/handson.svg"
+                  alt=""
+                  aria-hidden="true"
+                  class="h-14 w-14 object-contain"
+                />
+                <h3 class="type-h4 mt-3 text-body">Hands-on learning</h3>
+                <p class="type-body mt-1.5">
+                  Computer labs and practical projects that turn concepts into
+                  understanding.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 4: Clubs & culture -->
+            <article class="group" data-aos="fade-up" data-aos-delay="300">
+              <div class="overflow-hidden">
+                <img
+                  src="assets/img/dance.jpg"
+                  alt="Students performing in school clubs and cultural events"
+                  class="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="mt-4 border-t border-slate-300 pt-4">
+                <img
+                  src="assets/img/clubs.svg"
+                  alt=""
+                  aria-hidden="true"
+                  class="h-14 w-14 object-contain"
+                />
+                <h3 class="type-h4 mt-3 text-body">Clubs &amp; Culture</h3>
+                <p class="type-body mt-1.5">
+                  Clubs and competitions where every child gets to take part and
+                  lead.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Section CTA -->
+          <div class="mt-10 flex justify-start" data-aos="fade-up">
+            <a href="#enquiry" class="btn-primary">Request a Call Back</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 6: Academic Foundation, Campus Slider & Bento Cards
+           ================================================================= -->
+      <section
+        id="academics"
+        class="site-section relative overflow-hidden bg-surface-page"
+      >
+        <div class="site-container">
+          <!-- Two-Column Header -->
+          <div
+            class="mb-10 grid grid-cols-1 gap-5 md:mb-12 md:grid-cols-2 md:items-start md:gap-10"
+          >
+            <div data-aos="fade-right">
+              <h2 class="type-h2">
+                Strong foundations.
+                <strong class="block font-semibold"
+                  >Limitless possibilities.</strong
+                >
+              </h2>
+            </div>
+            <div class="md:pt-2" data-aos="fade-left" data-aos-delay="100">
+              <p class="type-body-lg">
+                At The Creek, every campus follows the CBSE curriculum: Strong
+                fundamentals, steady progress and room to explore.
+              </p>
+            </div>
+          </div>
+
+          <!-- Campus Showcase Slider Banner -->
+          <div
+            id="campusCarousel"
+            class="relative overflow-hidden bg-brand-blue"
+            tabindex="0"
+            aria-roledescription="carousel"
+            aria-label="Campus spaces showcase"
+            data-aos="fade-up"
+          >
+            <!-- Full-Width Natural-Height Image Stage -->
+            <div class="relative w-full overflow-hidden">
+              <img
+                id="campusSlideSpacer"
+                src="assets/img/carousel/campus.png"
+                alt=""
+                aria-hidden="true"
+                class="pointer-events-none block h-auto w-full opacity-0"
+              />
+              <!-- Dual Crossfade Image Layers -->
+              <img
+                id="campusSlideImgA"
+                src="assets/img/carousel/campus.png"
+                alt="The Creek campus buildings, playgrounds and landscaped grounds"
+                class="campus-slide-layer is-visible absolute inset-0 h-full w-full object-cover"
+              />
+              <img
+                id="campusSlideImgB"
+                src="assets/img/carousel/sports.jpg"
+                alt=""
+                aria-hidden="true"
+                class="campus-slide-layer is-hidden absolute inset-0 h-full w-full object-cover"
+              />
+
+              <!-- Responsive Gradient Scrim -->
+              <div
+                class="campus-slide-overlay pointer-events-none absolute inset-0 z-10"
+              ></div>
+            </div>
+
+            <!-- Slide Content, Arrow Controls & Thumbnails -->
+            <div
+              class="relative z-20 flex flex-col justify-between bg-brand-blue p-6 md:absolute md:inset-0 md:bg-transparent md:p-10 lg:p-12"
+            >
+              <div class="max-w-md text-white">
+                <div id="campusSlideCopy" class="campus-slide-copy">
+                  <h3 id="campusSlideTitle" class="type-quote text-white">
+                    See where your child
+                    <span class="block font-semibold"
+                      >will learn and play.</span
+                    >
+                  </h3>
+                  <p id="campusSlideDesc" class="type-body mt-3 text-white/90">
+                    Spacious classrooms, a basketball court and open grounds,
+                    all set within a green campus your child will use every day.
+                  </p>
+                </div>
+
+                <!-- Carousel Controls & Counter -->
+                <div class="mt-6 flex items-center gap-3">
+                  <button
+                    id="campusPrevBtn"
+                    type="button"
+                    aria-label="Previous campus slide"
+                    class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-brand-blue shadow-sm transition-all duration-200 hover:scale-105 hover:bg-brand-turquoise active:scale-95"
+                  >
+                    <svg
+                      class="h-4 w-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                  </button>
+                  <button
+                    id="campusNextBtn"
+                    type="button"
+                    aria-label="Next campus slide"
+                    class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-brand-blue shadow-sm transition-all duration-200 hover:scale-105 hover:bg-brand-turquoise active:scale-95"
+                  >
+                    <svg
+                      class="h-4 w-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </button>
+                  <span
+                    id="campusSlideCounter"
+                    aria-live="polite"
+                    class="type-label ml-1 text-white"
+                  >
+                    1 / 4
+                  </span>
+                </div>
+              </div>
+
+              <!-- Thumbnail Strip -->
+              <div
+                class="mt-8 flex items-center gap-2.5 overflow-x-auto pb-1 md:mt-0 md:self-end md:overflow-visible md:pb-0"
+              >
+                <button
+                  type="button"
+                  data-slide-index="0"
+                  aria-label="View slide 1"
+                  aria-current="true"
+                  class="campus-thumb is-active h-12 w-20 shrink-0 overflow-hidden border-2 border-white/60 opacity-75 sm:h-14 sm:w-24"
+                >
+                  <img
+                    src="assets/img/carousel/campus.png"
+                    alt="Campus overview"
+                    class="h-full w-full object-cover"
+                  />
+                </button>
+                <button
+                  type="button"
+                  data-slide-index="1"
+                  aria-label="View slide 2"
+                  aria-current="false"
+                  class="campus-thumb h-12 w-20 shrink-0 overflow-hidden border-2 border-white/60 opacity-75 sm:h-14 sm:w-24"
+                >
+                  <img
+                    src="assets/img/carousel/sports.jpg"
+                    alt="Sports courts and grounds"
+                    class="h-full w-full object-cover"
+                  />
+                </button>
+                <button
+                  type="button"
+                  data-slide-index="2"
+                  aria-label="View slide 3"
+                  aria-current="false"
+                  class="campus-thumb h-12 w-20 shrink-0 overflow-hidden border-2 border-white/60 opacity-75 sm:h-14 sm:w-24"
+                >
+                  <img
+                    src="assets/img/carousel/project.jpg"
+                    alt="Hands-on learning classroom"
+                    class="h-full w-full object-cover"
+                  />
+                </button>
+                <button
+                  type="button"
+                  data-slide-index="3"
+                  aria-label="View slide 4"
+                  aria-current="false"
+                  class="campus-thumb h-12 w-20 shrink-0 overflow-hidden border-2 border-white/60 opacity-75 sm:h-14 sm:w-24"
+                >
+                  <img
+                    src="assets/img/carousel/dance.jpg"
+                    alt="Activity hall and performances"
+                    class="h-full w-full object-cover"
+                  />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Three Academic Highlight Cards -->
+          <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+            <!-- Card 1 -->
+            <article
+              class="campus-feature-card flex flex-col justify-between bg-brand-turquoise p-7 text-heading sm:p-8"
+              data-aos="fade-up"
+            >
+              <div>
+                <img
+                  src="assets/img/curriculum.png"
+                  alt="CBSE curriculum book icon"
+                  class="h-18 w-18 object-contain"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="type-card-title text-body">
+                  The CBSE
+                  <strong class="block font-semibold">curriculum.</strong>
+                </h3>
+                <p class="type-body mt-3 text-body">
+                  A nationally recognised framework that builds strong
+                  fundamentals, year on year.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+              class="campus-feature-card flex flex-col justify-between bg-brand-sky p-7 text-heading sm:p-8"
+              data-aos="fade-up"
+              data-aos-delay="120"
+            >
+              <div>
+                <img
+                  src="assets/img/growth.png"
+                  alt="Continuous student growth icon"
+                  class="h-18 w-18 object-contain"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="type-card-title text-body">
+                  From Nursery
+                  <strong class="block font-semibold">onwards.</strong>
+                </h3>
+                <p class="type-body mt-3 text-body">
+                  A continuous CBSE journey across our six campuses.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article
+              class="campus-feature-card flex flex-col justify-between bg-brand-blue p-7 text-white sm:p-8"
+              data-aos="fade-up"
+              data-aos-delay="240"
+            >
+              <div>
+                <img
+                  src="assets/img/awards.png"
+                  alt="Awards and recognition medal icon"
+                  class="h-18 w-18 object-contain"
+                />
+              </div>
+              <div class="mt-4">
+                <h3 class="type-card-title text-white">
+                  250+ awards
+                  <strong class="block font-semibold">and counting.</strong>
+                </h3>
+                <p class="type-body mt-3 text-white/85">
+                  Recognition earned by The Creek family across its campuses
+                  since 2008.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Section CTA -->
+          <!-- <div class="mt-10 flex justify-start" data-aos="fade-up">
+            <a href="assets/pdf/brochure.pdf" download class="btn-outline">
+              Download Brochure
+            </a>
+          </div> -->
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 7: Admissions Promise & Family Story (#admissions)
+           ================================================================= -->
+      <section
+        id="admissions"
+        class="site-section relative overflow-hidden bg-brand-blue text-white"
+      >
+        <div class="site-container">
+          <div
+            class="grid grid-cols-1 items-center gap-10 md:grid-cols-12 md:gap-12"
+          >
+            <!-- Left Column: Centered Quote, Attribution & CTA -->
+            <div class="flex flex-col items-center text-center md:col-span-7">
+              <span
+                class="mb-6 block h-1 w-20 bg-brand-turquoise"
+                aria-hidden="true"
+                data-aos="zoom-in"
+              ></span>
+
+              <h2
+                class="type-quote max-w-lg text-white"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                Some journeys are best made together. Begin your child's here.
+              </h2>
+
+              <p
+                class="type-body mt-5 tracking-wide text-white/85"
+                data-aos="fade-up"
+                data-aos-delay="180"
+              >
+                The Creek Planet School · Since 2008
+              </p>
+
+              <div class="mt-8" data-aos="fade-up" data-aos-delay="260">
+                <a href="#enquiry" class="btn-white">Request a Call Back</a>
+              </div>
+            </div>
+
+            <!-- Right Column: Portrait Campus Image -->
+            <div
+              class="flex justify-center md:col-span-5 md:justify-end"
+              data-aos="fade-left"
+              data-aos-delay="150"
+            >
+              <div class="w-full max-w-sm overflow-hidden">
+                <img
+                  src="assets/img/journey.png"
+                  alt="Parent and child walking together along a tree-lined Creek campus"
+                  class="aspect-[4/5] w-full object-cover transition-transform duration-500 hover:scale-105"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 8: Frequently Asked Questions (#faq)
+           ================================================================= -->
+      <section
+        id="faq"
+        class="site-section relative overflow-hidden bg-surface-page"
+      >
+        <div class="site-container">
+          <div
+            class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-14"
+          >
+            <!-- Left Sticky Intro Column -->
+            <div
+              class="lg:sticky lg:top-28 lg:col-span-4"
+              data-aos="fade-right"
+            >
+              <img
+                src="assets/img/question.png"
+                alt="Questions illustration"
+                class="mb-6 h-20 w-20 object-contain"
+              />
+              <h2 class="type-h2">
+                Before you decide,
+                <strong class="block font-semibold">ask us anything.</strong>
+              </h2>
+              <p class="type-body mt-4 max-w-sm">
+                Straight answers to what families ask most. Anything we haven't
+                covered, we're happy to talk through on a call.
+              </p>
+
+              <div class="mt-6 flex flex-col items-start gap-3">
+                <a
+                  href="#enquiry"
+                  class="group inline-flex items-center gap-2 type-label text-brand-blue transition-colors duration-200 hover:text-heading"
+                >
+                  <span
+                    class="border-b border-brand-blue/40 pb-0.5 group-hover:border-heading"
+                    >Request a Call Back</span
+                  >
+                  <span
+                    aria-hidden="true"
+                    class="transition-transform duration-200 group-hover:translate-x-1"
+                    >→</span
+                  >
+                </a>
+                <!-- <a
+                  href="assets/pdf/brochure.pdf"
+                  download
+                  class="group inline-flex items-center gap-2 type-label text-brand-blue transition-colors duration-200 hover:text-heading"
+                >
+                  <span
+                    class="border-b border-brand-blue/40 pb-0.5 group-hover:border-heading"
+                    >Download Brochure</span
+                  >
+                  <span
+                    aria-hidden="true"
+                    class="transition-transform duration-200 group-hover:translate-x-1"
+                    >→</span
+                  >
+                </a> -->
+              </div>
+            </div>
+
+            <!-- Right Interactive FAQ Accordion -->
+            <div
+              class="lg:col-span-8"
+              data-aos="fade-left"
+              data-aos-delay="100"
+            >
+              <div
+                id="faqAccordion"
+                class="divide-y divide-slate-300 border-y border-slate-300"
+              >
+                <!-- Q1 (Open by Default) -->
+                <div class="faq-item is-open">
+                  <button
+                    type="button"
+                    class="faq-trigger flex w-full items-center justify-between gap-4 py-5 text-left sm:py-6"
+                    aria-expanded="true"
+                    aria-controls="faq-answer-1"
+                  >
+                    <span class="faq-question-text type-h4 font-semibold">
+                      My child is shy. How will you help them settle in during
+                      the first few weeks?
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <span class="faq-icon-bar"></span>
+                      <span class="faq-icon-bar faq-icon-bar--vertical"></span>
+                    </span>
+                  </button>
+                  <div
+                    id="faq-answer-1"
+                    class="faq-panel"
+                    role="region"
+                    aria-hidden="false"
+                  >
+                    <div class="faq-panel-inner">
+                      <p class="type-body pb-6 pr-8">
+                        Every child settles at their own pace. Our teachers are
+                        caring and committed, and they ease children gently into
+                        the school routine.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="faq-item">
+                  <button
+                    type="button"
+                    class="faq-trigger flex w-full items-center justify-between gap-4 py-5 text-left sm:py-6"
+                    aria-expanded="false"
+                    aria-controls="faq-answer-2"
+                  >
+                    <span class="faq-question-text type-h4 font-medium">
+                      Will play and time outdoors take away from academics?
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <span class="faq-icon-bar"></span>
+                      <span class="faq-icon-bar faq-icon-bar--vertical"></span>
+                    </span>
+                  </button>
+                  <div
+                    id="faq-answer-2"
+                    class="faq-panel"
+                    role="region"
+                    aria-hidden="true"
+                  >
+                    <div class="faq-panel-inner">
+                      <p class="type-body pb-6 pr-8">
+                        No. The CBSE curriculum stays at the heart of every day.
+                        Outdoor time adds to it: some lessons happen under the
+                        trees, where children learn by observing.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="faq-item">
+                  <button
+                    type="button"
+                    class="faq-trigger flex w-full items-center justify-between gap-4 py-5 text-left sm:py-6"
+                    aria-expanded="false"
+                    aria-controls="faq-answer-3"
+                  >
+                    <span class="faq-question-text type-h4 font-medium">
+                      Can my child join in a later grade, not just Nursery?
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <span class="faq-icon-bar"></span>
+                      <span class="faq-icon-bar faq-icon-bar--vertical"></span>
+                    </span>
+                  </button>
+                  <div
+                    id="faq-answer-3"
+                    class="faq-panel"
+                    role="region"
+                    aria-hidden="true"
+                  >
+                    <div class="faq-panel-inner">
+                      <!-- TODO: Replace with school-confirmed lateral admission policy -->
+                      <p class="type-body pb-6 pr-8">
+                        Details for admissions into later grades are being
+                        confirmed by the school. Please request a call back and
+                        our admissions team will share grade-specific seat
+                        availability.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="faq-item">
+                  <button
+                    type="button"
+                    class="faq-trigger flex w-full items-center justify-between gap-4 py-5 text-left sm:py-6"
+                    aria-expanded="false"
+                    aria-controls="faq-answer-4"
+                  >
+                    <span class="faq-question-text type-h4 font-medium">
+                      How will I know how my child is really doing, beyond
+                      marks?
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <span class="faq-icon-bar"></span>
+                      <span class="faq-icon-bar faq-icon-bar--vertical"></span>
+                    </span>
+                  </button>
+                  <div
+                    id="faq-answer-4"
+                    class="faq-panel"
+                    role="region"
+                    aria-hidden="true"
+                  >
+                    <div class="faq-panel-inner">
+                      <p class="type-body pb-6 pr-8">
+                        We look at the whole child: Academic, cultural, social
+                        and emotional growth. Your child's teachers can talk you
+                        through how they are doing in each.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="faq-item">
+                  <button
+                    type="button"
+                    class="faq-trigger flex w-full items-center justify-between gap-4 py-5 text-left sm:py-6"
+                    aria-expanded="false"
+                    aria-controls="faq-answer-5"
+                  >
+                    <span class="faq-question-text type-h4 font-medium">
+                      What happens on the callback? Will I be pushed to enrol?
+                    </span>
+                    <span class="faq-icon" aria-hidden="true">
+                      <span class="faq-icon-bar"></span>
+                      <span class="faq-icon-bar faq-icon-bar--vertical"></span>
+                    </span>
+                  </button>
+                  <div
+                    id="faq-answer-5"
+                    class="faq-panel"
+                    role="region"
+                    aria-hidden="true"
+                  >
+                    <div class="faq-panel-inner">
+                      <p class="type-body pb-6 pr-8">
+                        No pressure. Our admissions team answers your questions
+                        and helps you plan a campus visit. After that, the
+                        process moves at your pace: A campus visit, a
+                        counselling session with a tour, and a skill test, which
+                        can be completed in one to three visits.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Section 9: First Step Final Call-To-Action Banner
+           ================================================================= -->
+      <section
+        id="first-step"
+        class="site-section relative overflow-hidden bg-brand-turquoise pb-24"
+      >
+        <div class="site-container relative z-10 text-center">
+          <div class="mb-6 flex justify-center" data-aos="zoom-in">
+            <img
+              src="assets/img/firststep.png"
+              alt="Mountain peak and flag illustration"
+              class="firststep-icon h-20 w-20 object-contain"
+            />
+          </div>
+
+          <h2 class="type-h2 mx-auto max-w-2xl" data-aos="fade-up">
+            Every great journey
+            <strong class="block font-semibold"
+              >begins with a first step.</strong
+            >
+          </h2>
+
+          <p
+            class="type-body mx-auto mt-5 max-w-lg text-heading/90"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            Talk to our admissions team, see a campus for yourself and find the
+            right start for your child.
+          </p>
+
+          <div class="mt-7" data-aos="fade-up" data-aos-delay="200">
+            <a href="#enquiry" class="btn-dark">Request a Call Back</a>
+          </div>
+
+          <!-- <p
+            class="type-body-sm mt-4 text-heading/90"
+            data-aos="fade-up"
+            data-aos-delay="260"
+          >
+            Prefer to read first?
+            <a
+              href="assets/pdf/brochure.pdf"
+              download
+              class="font-medium text-heading underline underline-offset-4 transition-colors duration-200 hover:text-brand-blue"
+            >
+              Download Brochure
+            </a>
+          </p> -->
+        </div>
+
+        <!-- Bottom Decorative Wave Strip -->
+        <img
+          src="assets/img/strip.png"
+          alt=""
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-x-0 bottom-4 w-full min-w-full object-cover opacity-90"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        />
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         Site Footer
+         =================================================================== -->
+    <footer
+      class="bg-surface-footer pt-14 pb-6 text-white sm:pt-16 sm:pb-8 lg:pt-20"
+    >
+      <div class="site-container">
+        <div
+          class="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-12 lg:gap-10"
+        >
+          <!-- Brand Logo & Tagline -->
+          <div class="col-span-2 lg:col-span-5" data-aos="fade-up">
+            <a
+              href="#"
+              class="inline-flex w-44 items-center justify-center rounded-lg bg-white px-5 py-3 shadow-sm transition-transform duration-300 hover:scale-105"
+              aria-label="The Creek Planet School home"
+            >
+              <img
+                src="assets/img/logo.svg"
+                alt="The Creek Planet School"
+                class="h-auto w-full object-contain"
+              />
+            </a>
+            <p class="type-body-sm mt-5 max-w-xs text-white/80">
+              A nature-led CBSE school in Hyderabad. Beyond academics, closer to
+              nature, since 2008.
+            </p>
+          </div>
+
+          <!-- Explore Column -->
+          <div
+            class="col-span-1 min-w-0 lg:col-span-2"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <h3 class="type-label font-semibold text-white">Explore</h3>
+            <ul class="type-body-sm mt-5 space-y-3 text-white/75">
+              <li>
+                <a
+                  href="#about"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >About The Creek</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#learning"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Learning Approach</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#campus"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Campus</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#academics"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Academics</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#admissions"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Admissions</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Admissions Column -->
+          <div
+            class="col-span-1 min-w-0 lg:col-span-3"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <h3 class="type-label font-semibold text-white">Admissions</h3>
+            <ul class="type-body-sm mt-5 space-y-3 text-white/75">
+              <li>
+                <a
+                  href="#enquiry"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Request a Call Back</a
+                >
+              </li>
+              <!-- <li>
+                <a
+                  href="assets/pdf/brochure.pdf"
+                  download
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Download Brochure</a
+                >
+              </li> -->
+              <li class="pt-1">
+                <span class="block text-xs text-white/50"
+                  >Toll-free helpline</span
+                >
+                <a
+                  href="tel:18004253389"
+                  class="mt-1 inline-block text-white/90 transition-colors duration-200 hover:text-brand-turquoise"
+                  >1800-425-3389</a
+                >
+              </li>
+              <li>
+                <a
+                  href="mailto:info@thecreekschool.com"
+                  class="footer-wrap inline-block max-w-full transition-colors duration-200 hover:text-brand-turquoise"
+                  >info@thecreekschool.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#enquiry"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Book a campus visit</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Legal & Social Column -->
+          <div
+            class="col-span-2 min-w-0 sm:col-span-1 lg:col-span-2"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <h3 class="type-label font-semibold text-white">Legal</h3>
+            <ul class="type-body-sm mt-5 space-y-3 text-white/75">
+              <li>
+                <a
+                  href="#"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Cookie Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Facebook</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="transition-colors duration-200 hover:text-brand-turquoise"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div
+          class="mt-10 flex flex-col gap-3 border-t border-white/20 pt-5 text-xs text-white/60 sm:mt-12 lg:flex-row lg:items-center lg:justify-between"
+        >
+          <p>© 2026 The Creek Planet School. All rights reserved.</p>
+          <p>
+            Mercury · Venus · Neptune · Orbit · Sr. Seeds · Sr. Seeds Primary,
+            Hyderabad
+          </p>
+          <p>
+            Designed and developed by
+            <a
+              href="https://whitethoughts.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-medium text-white/85 underline decoration-white/30 underline-offset-4 transition-colors duration-200 hover:text-brand-turquoise hover:decoration-brand-turquoise"
+            >
+              White Thoughts &amp; Branding
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts: AOS + Focused Functional Modules -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/form.js"></script>
+    <script src="assets/js/carousel.js"></script>
+    <script src="assets/js/accordion.js"></script>
+  </body>
+</html>

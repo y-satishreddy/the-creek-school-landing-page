@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You | The Creek Planet School</title>
+
+    <link
+      rel="shortcut icon"
+      href="assets/img/favicon.png"
+      type="image/x-icon"
+    />
+
+    <!-- Google Fonts: Raleway & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Raleway:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                blue: "#1a4693",
+                blueDark: "#143775",
+                turquoise: "#63ddde",
+                sky: "#71d0ff",
+                ink: "#181818",
+              },
+              surface: {
+                page: "#ffffff",
+                soft: "#f4fbfd",
+              },
+              heading: "#1a4693",
+              body: "#4d4d4d",
+              muted: "#566370",
+            },
+            fontFamily: {
+              display: ["Raleway", "sans-serif"],
+              body: ["DM Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "DM Sans", sans-serif;
+        background-color: #f4fbfd;
+        color: #4d4d4d;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      @keyframes floatDown {
+        from {
+          opacity: 0;
+          transform: translateY(-14px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(18px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes popSpring {
+        0% {
+          opacity: 0;
+          transform: scale(0.72);
+        }
+        70% {
+          opacity: 1;
+          transform: scale(1.06);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      @keyframes checkDraw {
+        from {
+          stroke-dashoffset: 38;
+        }
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+
+      @keyframes waveDraw {
+        from {
+          stroke-dashoffset: 180;
+        }
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+
+      @keyframes orbitSpin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes waveDrift {
+        0%,
+        100% {
+          transform: translateX(0) translateY(0);
+        }
+        50% {
+          transform: translateX(-16px) translateY(4px);
+        }
+      }
+
+      @keyframes waveDriftReverse {
+        0%,
+        100% {
+          transform: translateX(0) translateY(0);
+        }
+        50% {
+          transform: translateX(14px) translateY(-3px);
+        }
+      }
+
+      @keyframes rippleExpand {
+        0% {
+          opacity: 0.55;
+          transform: scale(0.95);
+        }
+        100% {
+          opacity: 0;
+          transform: scale(1.38);
+        }
+      }
+
+      .anim-logo {
+        animation: floatDown 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+      }
+
+      .anim-emblem {
+        animation: popSpring 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+      }
+
+      .anim-check {
+        stroke-dasharray: 38;
+        stroke-dashoffset: 38;
+        animation: checkDraw 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.4s forwards;
+      }
+
+      .anim-heading {
+        animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
+      }
+
+      .anim-wave-underline {
+        stroke-dasharray: 180;
+        stroke-dashoffset: 180;
+        animation: waveDraw 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+      }
+
+      .anim-copy {
+        animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.38s both;
+      }
+
+      .anim-cta {
+        animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.48s both;
+      }
+
+      .anim-orbit {
+        animation: orbitSpin 28s linear infinite;
+      }
+
+      .anim-ripple {
+        animation: rippleExpand 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+
+      .anim-wave-slow {
+        animation: waveDrift 11s ease-in-out infinite;
+      }
+
+      .anim-wave-alt {
+        animation: waveDriftReverse 14s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .anim-logo,
+        .anim-emblem,
+        .anim-check,
+        .anim-heading,
+        .anim-wave-underline,
+        .anim-copy,
+        .anim-cta,
+        .anim-orbit,
+        .anim-ripple,
+        .anim-wave-slow,
+        .anim-wave-alt {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+          stroke-dashoffset: 0 !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body
+    class="min-h-[100dvh] w-full bg-gradient-to-b from-white via-[#f2fafd] to-[#e4f6fb] flex items-center justify-center p-5 sm:p-8 relative overflow-hidden"
+  >
+    <!-- Ambient Sky & Nature SVG Canvas -->
+    <svg
+      aria-hidden="true"
+      class="pointer-events-none fixed inset-0 h-full w-full"
+      xmlns="http://www.w3.org/2000/svg"
+      preserveAspectRatio="none"
+    >
+      <defs>
+        <radialGradient id="topGlow" cx="50%" cy="18%" r="55%">
+          <stop offset="0%" stop-color="#71d0ff" stop-opacity="0.22" />
+          <stop offset="55%" stop-color="#63ddde" stop-opacity="0.08" />
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#topGlow)" />
+    </svg>
+
+    <!-- Bottom Flowing Creek Wave SVG Layers -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none fixed inset-x-0 bottom-0 h-32 sm:h-44 overflow-hidden"
+    >
+      <svg
+        class="anim-wave-alt absolute bottom-0 left-[-4%] w-[108%] h-full"
+        viewBox="0 0 1440 220"
+        fill="none"
+        preserveAspectRatio="none"
+      >
+        <path
+          d="M0,110 C240,175 480,45 760,115 C1040,185 1240,70 1440,105 L1440,220 L0,220 Z"
+          fill="#71d0ff"
+          fill-opacity="0.22"
+        />
+      </svg>
+      <svg
+        class="anim-wave-slow absolute bottom-0 left-[-4%] w-[108%] h-full"
+        viewBox="0 0 1440 220"
+        fill="none"
+        preserveAspectRatio="none"
+      >
+        <path
+          d="M0,140 C300,70 560,195 880,125 C1140,68 1310,150 1440,120 L1440,220 L0,220 Z"
+          fill="#63ddde"
+          fill-opacity="0.25"
+        />
+        <path
+          d="M0,172 C360,125 680,205 1020,158 C1220,130 1340,175 1440,158 L1440,220 L0,220 Z"
+          fill="#1a4693"
+          fill-opacity="0.1"
+        />
+      </svg>
+    </div>
+
+    <!-- Subtle Floating Corner Leaf/Planet Accent SVGs -->
+    <!-- <svg
+      aria-hidden="true"
+      class="pointer-events-none fixed left-6 top-6 sm:left-12 sm:top-10 h-20 w-20 sm:h-28 sm:w-28 text-brand-blue/[0.08]"
+      viewBox="0 0 120 120"
+      fill="none"
+    >
+      <circle cx="60" cy="60" r="48" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6" />
+      <circle cx="60" cy="60" r="28" stroke="#63ddde" stroke-opacity="0.45" stroke-width="1.5" />
+    </svg>
+    <svg
+      aria-hidden="true"
+      class="pointer-events-none fixed right-6 top-10 sm:right-14 sm:top-14 h-16 w-16 sm:h-24 sm:w-24 text-brand-turquoise/40"
+      viewBox="0 0 100 100"
+      fill="none"
+    >
+      <path
+        d="M18 76 C22 36, 52 16, 84 18 C78 52, 54 78, 18 76 Z"
+        stroke="currentColor"
+        stroke-width="1.75"
+        fill="#63ddde"
+        fill-opacity="0.1"
+      />
+      <path
+        d="M22 72 C42 54, 60 38, 80 22"
+        stroke="#1a4693"
+        stroke-opacity="0.22"
+        stroke-width="1.5"
+        stroke-linecap="round"
+      />
+    </svg> -->
+
+    <!-- Open-Canvas 100vh Centered Editorial Layout (No Boxed Header/Footer) -->
+    <main class="relative z-10 w-full max-w-[600px] text-center pb-10 sm:pb-12">
+      <!-- Frosted Logo Pill -->
+      <div
+        class="anim-logo inline-flex items-center justify-center rounded-2xl bg-white/95 backdrop-blur-md px-3 py-3 shadow-[0_10px_30px_-10px_rgba(26,70,147,0.16)] ring-1 ring-brand-blue/10"
+      >
+        <img
+          src="assets/img/logo.svg"
+          alt="The Creek Planet School"
+          class="h-14 w-auto object-contain"
+        />
+      </div>
+
+      <!-- Orbital Planet Checkmark Emblem -->
+      <div
+        class="anim-emblem relative mx-auto mt-7 sm:mt-8 flex h-24 w-24 items-center justify-center"
+      >
+        <!-- Expanding Soft Ripple -->
+        <span
+          aria-hidden="true"
+          class="anim-ripple absolute inset-2 rounded-full border-2 border-brand-turquoise/50"
+        ></span>
+
+        <!-- Rotating Dashed Planet Orbit Ring -->
+        <svg
+          aria-hidden="true"
+          class="anim-orbit absolute inset-0 h-full w-full"
+          viewBox="0 0 96 96"
+          fill="none"
+        >
+          <circle
+            cx="48"
+            cy="48"
+            r="44"
+            stroke="#1a4693"
+            stroke-opacity="0.2"
+            stroke-width="1.5"
+            stroke-dasharray="5 6"
+          />
+          <circle cx="48" cy="4" r="3.5" fill="#63ddde" />
+          <circle cx="92" cy="48" r="2.5" fill="#1a4693" fill-opacity="0.55" />
+        </svg>
+
+        <!-- Center Blue Checkmark Core -->
+        <div
+          class="relative flex h-16 w-16 items-center justify-center rounded-full bg-brand-blue text-brand-turquoise shadow-[0_14px_30px_-8px_rgba(26,70,147,0.45)] ring-4 ring-white"
+        >
+          <svg
+            aria-hidden="true"
+            class="h-7 w-7"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path class="anim-check" d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Editorial Heading with Flowing Wave SVG Underline -->
+      <div class="anim-heading mt-6">
+        <h1
+          class="font-display text-[38px] sm:text-[50px] font-semibold leading-[1.08] tracking-[-0.03em] text-brand-blue"
+        >
+          Thank You!
+        </h1>
+        <svg
+          aria-hidden="true"
+          class="mx-auto mt-2.5 h-3 w-36 text-brand-turquoise"
+          viewBox="0 0 150 14"
+          fill="none"
+        >
+          <path
+            class="anim-wave-underline"
+            d="M4 8 C 28 2, 48 13, 75 7 C 102 1, 124 12, 146 6"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+
+      <!-- Concise Two-Line Paragraph -->
+      <p
+        class="anim-copy mt-4 mx-auto max-w-[480px] text-[15px] sm:text-[17px] leading-[1.6] text-muted"
+      >
+        Thank you for reaching out to The Creek Planet School.<br
+          class="hidden sm:inline"
+        />
+        Our admissions team will connect with you shortly.
+      </p>
+
+      <!-- Pill CTA Button -->
+      <div class="anim-cta mt-7 sm:mt-8">
+        <a
+          href="index.html"
+          class="group inline-flex items-center justify-center gap-3 rounded-md bg-brand-blue px-4 py-2 text-[15px] font-medium text-white shadow-[0_12px_28px_-8px_rgba(26,70,147,0.45)] hover:bg-brand-turquoise hover:text-brand-blue hover:shadow-[0_14px_30px_-8px_rgba(99,221,222,0.55)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-turquoise focus-visible:ring-offset-2 active:scale-[0.98] motion-reduce:transition-none transition-all duration-200 cursor-pointer"
+        >
+          <svg
+            aria-hidden="true"
+            class="h-4 w-4 text-brand-turquoise transition-all duration-200 group-hover:-translate-x-1 group-hover:text-brand-blue motion-reduce:transform-none"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M19 12H5" />
+            <path d="M12 19l-7-7 7-7" />
+          </svg>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </main>
+  </body>
+</html>
